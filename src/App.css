@@ -1,0 +1,307 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+html,
+body {
+  font-family: var(--font-sans);
+}
+
+.color-blue {
+  color: var(--color-accent);
+}
+
+.bg-grey {
+  background-color: var(--color-bg);
+}
+
+/* ========== Scrollbar ========== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* ========== Details page ========== */
+.top-image {
+  min-height: 180px;
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #0d9488 100%);
+}
+
+.img-column {
+  height: 75px;
+}
+
+.profile-image {
+  height: 150px;
+  width: 150px;
+  position: relative;
+  top: -75px;
+  border: 4px solid var(--color-surface);
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: var(--shadow-md);
+}
+
+/* ========== Navbar ========== */
+.app-navbar {
+  background: var(--color-surface) !important;
+  border-bottom: 1px solid var(--color-border) !important;
+  box-shadow: var(--shadow-sm);
+  padding: 0.75rem 1.5rem;
+}
+
+.app-navbar .navbar-brand img {
+  transition: opacity 0.2s ease;
+}
+
+.craftcv-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.craftcv-logo-icon {
+  display: block;
+  flex-shrink: 0;
+}
+
+.craftcv-logo-text {
+  font-size: 1.375rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+}
+
+.craftcv-logo-text span {
+  color: var(--color-primary);
+}
+
+.craftcv-logo:hover .craftcv-logo-text,
+.craftcv-logo:hover .craftcv-logo-icon {
+  opacity: 0.9;
+}
+
+.app-navbar .navbar-brand:hover img {
+  opacity: 0.85;
+}
+
+.app-nav-link {
+  color: var(--color-text-muted) !important;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  padding: 0.5rem 1rem !important;
+  border-radius: var(--radius-sm);
+  transition: color 0.2s ease, background-color 0.2s ease;
+  text-decoration: none;
+}
+
+.app-nav-link:hover {
+  color: var(--color-primary) !important;
+  background-color: var(--color-primary-light);
+}
+
+.app-nav-link.active {
+  color: var(--color-primary) !important;
+  background-color: var(--color-primary-light);
+  font-weight: 600;
+  border-bottom: none;
+}
+
+/* ========== Section cards (Details) ========== */
+.section-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.section-card h5 {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* ========== Buttons ========== */
+.btn-primary-app {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-primary-app:hover {
+  background: var(--color-primary-dark);
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.template-badge {
+  display: inline-block;
+  padding: 0.375rem 1rem;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+.btn-outline-app {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  background: transparent;
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-outline-app:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+/* ========== Edit / Delete actions ========== */
+.edit {
+  margin: 10px;
+  padding: 8px;
+  color: var(--color-text-muted);
+  transition: 0.2s ease;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+}
+
+.edit:hover {
+  color: var(--color-primary);
+  background-color: var(--color-primary-light);
+}
+
+.delete {
+  transition: 0.2s ease;
+}
+
+.delete:hover {
+  color: #dc3545;
+  background-color: #fef2f2;
+}
+
+/* ========== Tags ========== */
+.tag,
+.technology {
+  padding: 4px 12px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  color: var(--color-text);
+}
+
+.dropdown-list {
+  min-height: 200px;
+  overflow-y: auto;
+}
+
+/* ========== PDF preview ========== */
+.font-bold {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.font-thin {
+  font-size: 2rem;
+  font-weight: 300;
+}
+
+.firstname {
+  position: relative;
+  top: 20px;
+}
+
+.title {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-text);
+}
+
+.bg-1 {
+  background-color: #f1f5f9;
+}
+
+.bg-2 {
+  background-color: #1e293b;
+}
+
+.bg-3 {
+  background-color: #334155;
+}
+
+.pdf {
+  width: 210mm;
+  min-height: 297mm;
+  height: auto;
+  box-shadow: var(--shadow-lg);
+  border-radius: var(--radius-sm);
+  overflow: visible;
+}
+
+.pdf-profile-image {
+  height: 150px;
+  width: 150px;
+  border: 4px solid white;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* ========== Footer ========== */
+.app-footer {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding: 1.5rem 0;
+  margin-top: auto;
+}
+
+.app-footer p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.app-footer strong {
+  color: var(--color-text);
+  font-weight: 600;
+}

@@ -1,0 +1,246 @@
+/* Template thumbnail previews on home page */
+.template-thumb {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem;
+  box-sizing: border-box;
+}
+
+.template-thumb-header {
+  height: 22%;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.template-thumb-body {
+  display: flex;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.template-thumb-body-reverse {
+  flex-direction: row-reverse;
+}
+
+.template-thumb-sidebar {
+  width: 35%;
+  border-radius: 4px;
+}
+
+.template-thumb-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-top: 0.25rem;
+}
+
+.template-thumb-line {
+  height: 8px;
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+.template-thumb-line.short {
+  width: 55%;
+}
+
+.template-thumb-line.medium {
+  width: 70%;
+}
+
+.template-thumb-line.wide {
+  width: 85%;
+}
+
+.template-thumb-creative {
+  position: relative;
+  padding-top: 1.25rem;
+}
+
+.template-thumb-creative-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 10px;
+  border-radius: 4px 4px 0 0;
+}
+
+.template-thumb-minimal {
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1.5rem 1rem;
+}
+
+.template-thumb-elegant {
+  padding: 1rem;
+}
+
+.template-thumb-elegant-header {
+  text-align: center;
+  margin-bottom: 0.75rem;
+}
+
+.template-thumb-traditional {
+  padding: 1rem;
+  gap: 0.45rem;
+}
+
+.template-thumb-traditional-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.template-thumb-traditional-rule {
+  height: 3px;
+  border-radius: 999px;
+}
+
+/* PDF template layouts */
+.pdf-section-title {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.75rem;
+}
+
+.pdf-contact-row {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+}
+
+.pdf-contact-text {
+  word-break: break-all;
+  font-size: 0.875rem;
+}
+
+.pdf-skill-tag {
+  background-color: transparent !important;
+}
+
+.pdf-skill-tag-light {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  color: #fff !important;
+  padding: 4px 12px;
+  margin: 0 8px 8px 0;
+  font-size: 0.875rem;
+}
+
+.pdf-template-label {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+  margin: 0;
+}
+
+.pdf-modern-header {
+  width: 100%;
+}
+
+.pdf-modern-name {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.pdf-modern-tagline {
+  font-size: 1.05rem;
+  opacity: 0.95;
+}
+
+.pdf-creative-top {
+  height: 12px;
+  width: 100%;
+}
+
+.pdf-creative-sidebar .pdf-profile-image {
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+.pdf-creative-contact {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+  word-break: break-all;
+}
+
+.pdf-creative-links {
+  margin: 1rem 0;
+}
+
+.pdf-minimal-name {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin: 0.75rem 0 0.25rem;
+}
+
+.pdf-minimal-tagline {
+  font-size: 1.05rem;
+  color: #64748b;
+}
+
+.pdf-minimal-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  color: #475569;
+}
+
+.pdf-minimal-contact:not(:last-child)::after {
+  content: '•';
+  margin-left: 0.75rem;
+  color: #cbd5e1;
+}
+
+.pdf-elegant-name {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0.75rem 0 0.25rem;
+}
+
+.pdf-elegant-tagline {
+  font-style: italic;
+  color: #64748b;
+}
+
+.pdf-elegant-rule {
+  width: 80px;
+  height: 3px;
+  margin: 1rem auto 0;
+}
+
+.pdf-traditional-name {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.pdf-traditional-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.875rem;
+}
+
+.pdf-traditional-rule {
+  height: 3px;
+  width: 100%;
+}
+
+.pdf-sidebar {
+  min-height: 100%;
+}
+
+.pdf-minimal .px-4 {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
